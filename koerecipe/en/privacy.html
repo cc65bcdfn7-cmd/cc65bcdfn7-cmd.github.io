@@ -23,7 +23,7 @@ nav { margin-top: 40px; font-size: .9rem; }
 <body>
 <main>
 <h1>Koe Recipe Privacy Policy</h1>
-<p>Last updated: November 24, 2026</p>
+<p>Last updated: November 30, 2026</p>
 <p>This page explains how Koe Recipe (the &quot;App&quot;) handles your information. The Japanese version of this policy (<a href="https://cc65bcdfn7-cmd.github.io/koerecipe/privacy.html">https://cc65bcdfn7-cmd.github.io/koerecipe/privacy.html</a>) is the original. This English text has the same meaning.</p>
 <h2>1. Summary</h2>
 <ul>
@@ -31,8 +31,8 @@ nav { margin-top: 40px; font-size: .9rem; }
 <li>Public posts, likes and reports are sent to Apple&#x27;s CloudKit. Your voice, menus and shopping lists are never sent.</li>
 <li>When you use Siri or Shortcuts, Apple&#x27;s Siri handles your voice under Apple&#x27;s terms. The App does not receive that voice or its text. This is separate from the App&#x27;s own voice control, which is processed only on your device.</li>
 <li>In Settings, &quot;Export saved data&quot; lets you turn what is stored on your device into a file. It is shared only if you choose to share it. Nothing is sent to the developer.</li>
-<li>All cooking and menu features are free. Ads (Google AdMob) appear on the Home and Menu Roulette screens.</li>
-<li>If you buy the monthly auto-renewing subscription &quot;Ad-Free&quot;, ads stop appearing.</li>
+<li>Most features, including voice control, menus, shopping and saving, are free. Ads (Google AdMob) appear on the Home and Menu Roulette screens.</li>
+<li>If you buy the monthly auto-renewing subscription &quot;Ad-Free&quot;, ads stop appearing and you can generate weekly menus with quick dishes (20 minutes or less) on weekdays and regular dishes on weekends.</li>
 <li>No ads are shown while you cook (during voice control, reading aloud, timers and confirmations), or on the recipe, weekly menu and shopping list screens.</li>
 <li>Before showing ads, the App may show the iPhone&#x27;s tracking permission prompt (App Tracking Transparency) once. It does not appear if your iPhone is set not to allow such requests or if you have already answered. Every feature works whether or not you allow tracking. Ads can be tailored to you only if you allow it (and, in regions where a consent screen is shown, depending on that consent).</li>
 </ul>
@@ -40,8 +40,10 @@ nav { margin-top: 40px; font-size: .9rem; }
 <p>The App stores the following on your iPhone. If you use iPhone backups (iCloud or computer backups), this data may be included in them.</p>
 <ul>
 <li>Your weekly menu (including settings such as servings) and shopping checks</li>
-<li>Saved weeks (menu combinations) and a copy of the previous week from before a swap</li>
-<li>Your place in a recipe while cooking (so you can resume)</li>
+<li>Ingredients you mark as already at home on your shopping list</li>
+<li>Saved weeks (menu combinations), a copy of the previous week from before a swap, copies of unreadable saved data, and records used to recover a swap</li>
+<li>Your cooking progress so you can resume. For each dish cooked simultaneously, this includes steps, completion marks, timer end times and paused time remaining, as well as the selected dish</li>
+<li>A mark that you declined the posting prompt after simultaneous cooking</li>
 <li>Your favorite recipes, and your favorites folders (name, color, icon and the recipes in them)</li>
 <li>Notes you write for each recipe</li>
 <li>Your text size for cooking (standard, large, extra large)</li>
@@ -106,6 +108,7 @@ nav { margin-top: 40px; font-size: .9rem; }
 <h2>Exporting your saved data (1.5)</h2>
 <ul>
 <li>In Settings, &quot;Export saved data&quot; can turn what is stored on your device into a JSON file. The file is created only when you press &quot;Create file&quot;.</li>
+<li>The new saved progress that groups multiple dishes together, and the mark that you declined the posting prompt, are not currently included in the export.</li>
 <li>It includes favorites, folders, notes, your place in a recipe, menus, saved weeks, Roulette settings, text size and the servings you last chose, your post nickname and your own drafts (including tips and photos with metadata such as location removed), the number of blocks and reports, and so on.</li>
 <li>It does not include account information, CloudKit identifiers, purchase and ad information, device identifiers, or the content of other people&#x27;s posts.</li>
 <li>The file is created in the App&#x27;s temporary storage and is deleted when you leave that screen. It leaves the App only when you press &quot;Share&quot; and choose a destination in the iPhone&#x27;s share sheet. How the destination handles it depends on the destination.</li>
@@ -113,8 +116,8 @@ nav { margin-top: 40px; font-size: .9rem; }
 </ul>
 <h2>Sharing your shopping list and &quot;At home&quot; (1.6)</h2>
 <ul>
-<li>&quot;At home&quot; marks are saved only on this device.</li>
-<li>Your shopping list is shared only when you tap the share button and choose a destination in the iPhone share sheet. Only the names, quantities and store sections of items you have not bought yet (excluding &quot;At home&quot; items) and the time the list was made are shared. Nothing is sent to the developer. How the destination you choose (such as LINE) handles it depends on that destination.</li>
+<li>Marks for ingredients you already have at home are saved on this device.</li>
+<li>Your shopping list is shared only when you tap the share button and choose a destination in the iPhone share sheet. Only the names, purchase quantities and store sections of items you have not bought yet (excluding ingredients you have marked as already at home) and the time the list was made are shared. Nothing is sent to the developer. How the destination you choose (such as LINE) handles it depends on that destination.</li>
 </ul>
 <h2>8. Changes</h2>
 <p>When this policy changes, this page is updated.</p>
