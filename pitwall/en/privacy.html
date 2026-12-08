@@ -17,16 +17,56 @@ h1 { font-size: 1.5rem; line-height: 1.4; margin: 0 0 8px; }
 h2 { font-size: 1.1rem; margin: 32px 0 8px; padding-top: 16px; border-top: 1px solid var(--line); }
 p, li { overflow-wrap: anywhere; }
 a { color: var(--accent); }
+table { border-collapse: collapse; width: 100%; margin: 16px 0; font-size: .95rem; }
+th, td { border: 1px solid var(--line); padding: 4px 8px; text-align: left; vertical-align: top; }
 nav { margin-top: 40px; font-size: .9rem; }
 </style>
 </head>
 <body>
 <main>
 <h1>P1 Racing Privacy Policy</h1>
-<p>Effective date / last updated: November 30, 2026</p>
+<p>Effective / last updated: December 8, 2026</p>
 <p>Operator: Mebae Games</p>
+<table>
+<tr><th>Version</th><th>Ads</th><th>Data sent out (by the developer)</th></tr>
+<tr><td>1.0</td><td>None</td><td>None</td></tr>
+<tr><td>1.1 and later</td><td>Yes (a banner on the result screen, only with tracking permission, and after the consent check where required)</td><td>No developer server. Ads are served by Google</td></tr>
+</table>
+<h2>1. Version 1.1 and later (with ads)</h2>
+<p>P1 Racing stores and uses game data such as setups, garage cars, race records, and personal bests on your device. It has no app account registration, built-in cloud sync, or online multiplayer. This version does not authenticate with Game Center or submit times to it. It has no feature that sends game data to a developer server, and no developer-operated gameplay analytics or crash-report uploads.</p>
+<p><strong>Ads.</strong> Starting with 1.1, the app may show a Google banner ad at the bottom of the race result screen. There are no full-screen or rewarded ads. A banner can appear only on the result of your 4th, 8th, 12th... finished race, at most twice per app launch. Ads are never shown during a race, spectating, replay, tuning, or on the home screen.</p>
+<p><strong>When ads are shown.</strong> The ad SDK (Google Mobile Ads SDK) is started, and an ad is requested, only when both of these are true:</p>
+<ol>
+<li>You chose "Allow" in the iOS tracking prompt (App Tracking Transparency).</li>
+<li>The ad-consent check (Google's User Messaging Platform, UMP) has completed for this launch and UMP allows requesting ads (in regions that require consent, after you answer the consent form, including when you decline; see below).</li>
+</ol>
+<p>If either is not met (including "Ask App Not to Track", tracking restricted, no choice made yet, or UMP not allowing ad requests because the required consent check has not completed or has failed), the SDK is not started, no ad is requested, and no ad is shown. The whole game remains free and fully playable without ads.</p>
+<p><strong>If you decline consent.</strong> In regions that require consent, if you decline in the consent form but have allowed tracking, the app may still request non-personalized ads (Google may show limited ads). To stop ad requests entirely, do not allow tracking (you can change this in your device's Settings at any time).</p>
+<p><strong>At launch.</strong> In 1.1 and later, when the app launches and before any ad is requested, UMP contacts Google to check the consent status (this is not an ad request).</p>
+<p><strong>When the prompts appear.</strong> When the app is launched while online and UMP has finished checking the consent status, the app shows the prompts the first time the home screen appears with no other screen on top. You do not need to finish a race. It shows the consent form (only where required) and then the tracking prompt (only if you have not chosen yet). They never appear during a race, spectating or a replay. The tracking prompt is requested at most once per launch. If the consent status cannot be checked in a launch (for example, when offline), no prompt or ad is shown in that launch.</p>
+<p><strong>Ad type.</strong> The app requests non-personalized ads only (ads not tailored to your interests) and limits ad content to rated G. It does not use Google's publisher first-party ID personalization. Non-personalized ads can still involve data collection by Google for ad delivery, measurement and fraud prevention (see below).</p>
+<p><strong>Data Google may collect.</strong> When an ad is requested, and when UMP checks the consent status at launch, according to Google's published information and the privacy manifests bundled with the SDKs (Google Mobile Ads SDK 13.11.0, UMP 3.1.0), the SDKs may collect:</p>
+<ul>
+<li>A device identifier (such as the advertising identifier, IDFA, if you chose "Allow")</li>
+<li>Advertising data (records of ad requests and impressions)</li>
+<li>Approximate location (a coarse area derived from the IP address; precise GPS location is not collected)</li>
+<li>Product interaction (such as ad views and taps)</li>
+<li>Crash data, performance data and other diagnostic data</li>
+</ul>
+<p>These are used for ad delivery, ad measurement, analytics, fraud prevention and operating the SDKs. <strong>Tracking:</strong> if you chose "Allow", your device identifier may be linked with data from other companies' apps and websites to show ads and measure their effectiveness. If you do not allow it, this does not happen and no ads are shown. The developer does not receive this data directly. Google handles it under its own policies (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a> , <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a> ).</p>
+<p><strong>How to change your ad privacy settings.</strong></p>
+<ul>
+<li>Ad consent (UMP): open "Ad privacy settings" on the app's Info screen to review or change your choice at any time. This entry is shown only in regions where a consent choice applies.</li>
+<li>Tracking permission: change it in iOS Settings &gt; Privacy &amp; Security &gt; Tracking. If you turn it off, no ads are shown from then on.</li>
+<li>The count used for ad frequency is kept only while the app is running and is not saved. iOS stores your tracking choice, and Google's component stores your consent choice, on your device.</li>
+</ul>
+<p><strong>EU, UK and other regions.</strong> The app is not distributed in the European Union (its 27 member states). In the UK and other regions where the law requires consent, the app shows the UMP consent form and does not request ads until that check is complete (if you decline, see "If you decline consent" above).</p>
+<p><strong>Children.</strong> We do not knowingly collect personal information from children. Ads are limited to content rated G and are not personalized. If consent is required at your age, follow the laws of your region and get a parent's or guardian's consent.</p>
+<h2>2. Version 1.0 (no ads)</h2>
+<p>Version 1.0 has no ads. It has no ad-related data collection and no tracking prompt.</p>
 <p>P1 Racing stores and uses game data such as setups, garage cars, race records, and personal bests on your device. It has no app account registration, built-in cloud sync, or online multiplayer. This version does not authenticate with Game Center or submit times to it.</p>
 <p>This version has no ads, in-app purchases, or developer-operated gameplay analytics or crash-report uploads. It has no feature that sends game data to a developer server. We do not track you across other apps or websites for advertising.</p>
+<h2>3. All versions</h2>
 <p>Local data is used to retain settings and records across launches. Deleting the app may remove local saves. The developer cannot remotely retrieve or restore your local saves through the app. Apple services such as OS backups follow Apple's settings and policies.</p>
 <p>Support and privacy web pages open in your device's browser.</p>
 <p>If you contact support, the contact details and problem description you choose to provide will be used to respond. Please do not send secrets or unnecessary personal information.</p>
