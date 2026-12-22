@@ -1,7 +1,47 @@
 {
   "schemaVersion": 1,
-  "catalogRevision": "2026-11-11T22:28:46.570Z",
+  "catalogRevision": "2026-12-22T11:30:00.000Z",
   "enabled": true,
   "cacheTTLSeconds": 86400,
-  "apps": []
+  "apps": [
+    {
+      "key": "mahjong-efficiency",
+      "brand": "mebae-studio",
+      "name": "麻雀効率 - AI何切る・牌効率",
+      "shortDescription": "この手、何を切る？ AIが根拠つきで答えます",
+      "iconURL": "https://cc65bcdfn7-cmd.github.io/catalog/v1/icons/mahjong-efficiency.png",
+      "appStoreId": "6816398598",
+      "tags": ["mahjong", "puzzle"],
+      "regions": ["jp"],
+      "audience": "general",
+      "minAge": 17,
+      "priority": 50
+    },
+    {
+      "key": "koe-recipe",
+      "brand": "mebae-studio",
+      "name": "こえレシピ：手ぶらで料理",
+      "shortDescription": "「次」と話すだけで進む、声の料理レシピ",
+      "iconURL": "https://cc65bcdfn7-cmd.github.io/catalog/v1/icons/koe-recipe.png",
+      "appStoreId": "6835011465",
+      "tags": ["recipes", "cooking"],
+      "regions": ["jp"],
+      "audience": "general",
+      "minAge": 4,
+      "priority": 50
+    },
+    {
+      "key": "p1-racing",
+      "brand": "mebae-studio",
+      "name": "P1レーシング",
+      "shortDescription": "車と作戦を調整して、走りを見守るレース",
+      "iconURL": "https://cc65bcdfn7-cmd.github.io/catalog/v1/icons/p1-racing.png",
+      "appStoreId": "6840353264",
+      "tags": ["racing", "simulation"],
+      "regions": ["jp"],
+      "audience": "general",
+      "minAge": 4,
+      "priority": 50
+    }
+  ]
 }
