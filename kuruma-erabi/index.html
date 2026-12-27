@@ -24,7 +24,7 @@ nav{flex:none;display:grid;grid-template-columns:repeat(5,1fr);gap:2px 4px;backg
 @media(min-width:700px){nav{grid-template-columns:repeat(8,1fr)}}@media(min-width:1280px){nav{grid-template-columns:repeat(15,1fr)}}@media(max-width:375px){.ticks b{font-size:11.5px!important;letter-spacing:-.02em}}
 nav button{white-space:nowrap;border:0;background:none;border-radius:12px;font-size:11px;line-height:1.3;padding:4px 0;min-width:0}
 nav button svg{display:block;width:24px;height:24px;margin:0 auto 1px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-@media(max-height:700px){.open nav{display:flex;overflow-x:auto}.open nav button{flex:0 0 68px}}
+
 h2:focus{outline:0}
 nav button.on{background:var(--ink);color:#fff}nav button[aria-expanded=true]{box-shadow:inset 0 0 0 3px var(--ac)}
 dialog{border:0;border-radius:20px 20px 0 0;padding:20px;margin:auto auto 0;width:100%;max-width:640px;max-height:85dvh;background:var(--card);color:var(--ink)}
@@ -42,6 +42,10 @@ input::-moz-range-thumb{width:24px;height:24px;border-radius:50%;background:var(
 .row button[aria-pressed=true]{border-color:var(--ac);color:var(--ac);font-weight:700}
 table{width:100%;border-collapse:collapse}td,th{padding:8px 4px;border-bottom:1px solid var(--line);text-align:left;font-weight:400}th{color:var(--sub)}
 .photo{display:block;text-align:center;background:var(--ink);color:#fff;text-decoration:none;border-radius:12px;padding:12px}.ad{margin-top:28px;padding-top:12px;border-top:1px solid var(--line);min-height:120px}small{color:var(--sub)}a{color:#2a6f8f}
+@media(max-height:700px){.open header{padding-top:8px}.open #n{font-size:34px}.open #chips{min-height:48px;padding-bottom:0}.open #field{min-height:64px;padding-top:4px}.open #sheet{flex:0 1 auto;min-height:0;max-height:50dvh;padding:8px 16px 0}.open #sheet .row:last-child{position:sticky;bottom:0;z-index:2;margin-top:4px;padding:4px 0 8px;background:var(--card)}.open nav{padding-top:3px;padding-bottom:calc(3px + env(safe-area-inset-bottom));gap:0 4px}.open nav button{min-height:40px;padding:2px 0;line-height:1.2}.open nav button svg{width:20px;height:20px;margin-bottom:0}}
+@media(max-width:359px){nav button{font-size:10px;letter-spacing:-.06em}}
+@media(max-height:700px){.open #relax{flex:0 1 auto;min-height:0;overflow-y:auto}}
+@media(max-height:500px) and (min-width:560px){.open header{padding:4px 16px 0}.open #n{font-size:28px}.open #reset{min-height:32px}.open #chips{min-height:44px;padding-top:0}.open #field{flex:0 0 0;min-height:0;padding-block:0}.open #relax{flex:none;max-height:52px}.open #sheet{flex:1 1 0;max-height:none}.open #sheet .row:last-child{position:static}.open nav{grid-template-columns:repeat(8,1fr)}}
 @media(prefers-reduced-motion:reduce){.car,.car.out{transition:none}}
 </style></head><body>
 <header><span id="n" aria-live="polite"></span><span>台</span><small class="src">国産6社の新車<br>ホンダ・三菱・レクサスは未収録</small><button id="reset" hidden>すべて戻す</button></header>
